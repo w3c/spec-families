@@ -507,6 +507,12 @@
     ]
   },
   {
+    "name": "CSS Spatial Layout",
+    "series": [
+      "css-spatial"
+    ]
+  },
+  {
     "name": "CSS Spatial Navigation",
     "series": [
       "css-nav"
@@ -1316,7 +1322,6 @@
     "name": "Multi-screen support",
     "series": [
       "openscreen-application",
-      "openscreen-network",
       "presentation-api",
       "remote-playback",
       "window-management"
