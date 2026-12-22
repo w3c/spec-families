@@ -1105,7 +1105,8 @@
       "json-ld-api",
       "json-ld-framing",
       "json-ld-streaming",
-      "yaml-ld"
+      "yaml-ld",
+      "yaml-ld-extended-profile"
     ]
   },
   {
